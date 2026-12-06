@@ -1,0 +1,232 @@
+{
+  "RESPONSE": {
+    "RESULT": [
+      {
+        "TrainStation": [
+          {
+            "AdvertisedLocationName": "Stockholm C",
+            "AdvertisedShortLocationName": "Stockholm C",
+            "LocationSignature": "Cst",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Stockholms central"
+          },
+          {
+            "AdvertisedLocationName": "Stockholm Odenplan",
+            "AdvertisedShortLocationName": "Odenplan",
+            "LocationSignature": "Sod",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Stockholm Södra",
+            "AdvertisedShortLocationName": "Sthlm Södra",
+            "LocationSignature": "Sst",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Uppsala C",
+            "AdvertisedShortLocationName": "Uppsala C",
+            "LocationSignature": "U",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Uppsala central"
+          },
+          {
+            "AdvertisedLocationName": "Gävle C",
+            "AdvertisedShortLocationName": "Gävle C",
+            "LocationSignature": "Gä",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Gävle central"
+          },
+          {
+            "AdvertisedLocationName": "Tierp",
+            "AdvertisedShortLocationName": "Tierp",
+            "LocationSignature": "Tp",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Karlstad C",
+            "AdvertisedShortLocationName": "Karlstad C",
+            "LocationSignature": "Ks",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Karlstad central"
+          },
+          {
+            "AdvertisedLocationName": "Hallsberg",
+            "AdvertisedShortLocationName": "Hallsberg",
+            "LocationSignature": "Hpbg",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Örebro C",
+            "AdvertisedShortLocationName": "Örebro C",
+            "LocationSignature": "Ör",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Örebro central"
+          },
+          {
+            "AdvertisedLocationName": "Kil",
+            "AdvertisedShortLocationName": "Kil",
+            "LocationSignature": "Kil",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Kristinehamn",
+            "AdvertisedShortLocationName": "Kristinehamn",
+            "LocationSignature": "Khn",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Laxå",
+            "AdvertisedShortLocationName": "Laxå",
+            "LocationSignature": "Lå",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Degerfors",
+            "AdvertisedShortLocationName": "Degerfors",
+            "LocationSignature": "Dg",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Märsta",
+            "AdvertisedShortLocationName": "Märsta",
+            "LocationSignature": "Mr",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Solna",
+            "AdvertisedShortLocationName": "Solna",
+            "LocationSignature": "Sol",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Sollentuna",
+            "AdvertisedShortLocationName": "Sollentuna",
+            "LocationSignature": "Sta",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Upplands Väsby",
+            "AdvertisedShortLocationName": "Upplands Väsby",
+            "LocationSignature": "Upv",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Södertälje C",
+            "AdvertisedShortLocationName": "Södertälje C",
+            "LocationSignature": "Söc",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Södertälje central"
+          },
+          {
+            "AdvertisedLocationName": "Flemingsberg",
+            "AdvertisedShortLocationName": "Flemingsberg",
+            "LocationSignature": "Flb",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Göteborg C",
+            "AdvertisedShortLocationName": "Göteborg C",
+            "LocationSignature": "G",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Göteborgs central"
+          },
+          {
+            "AdvertisedLocationName": "Göteborg Gamlestaden",
+            "AdvertisedShortLocationName": "Gamlestaden",
+            "LocationSignature": "Gas",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Skövde C",
+            "AdvertisedShortLocationName": "Skövde C",
+            "LocationSignature": "Sk",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Skövde central"
+          },
+          {
+            "AdvertisedLocationName": "Alingsås",
+            "AdvertisedShortLocationName": "Alingsås",
+            "LocationSignature": "As",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Linköping C",
+            "AdvertisedShortLocationName": "Linköping C",
+            "LocationSignature": "Lp",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Linköpings central"
+          },
+          {
+            "AdvertisedLocationName": "Södertälje Syd",
+            "AdvertisedShortLocationName": "Södertälje S",
+            "LocationSignature": "Sy",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Norrköping C",
+            "AdvertisedShortLocationName": "Norrköping C",
+            "LocationSignature": "Nr",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Norrköpings central"
+          },
+          {
+            "AdvertisedLocationName": "Katrineholm C",
+            "AdvertisedShortLocationName": "Katrineholm C",
+            "LocationSignature": "Kh",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Mjölby",
+            "AdvertisedShortLocationName": "Mjölby",
+            "LocationSignature": "My",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Västerhaninge",
+            "AdvertisedShortLocationName": "Västerhaninge",
+            "LocationSignature": "Vhe",
+            "CountryCode": "SE"
+          },
+          {
+            "AdvertisedLocationName": "Malmö C",
+            "AdvertisedShortLocationName": "Malmö C",
+            "LocationSignature": "M",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Malmö central"
+          },
+          {
+            "AdvertisedLocationName": "Arlanda C",
+            "AdvertisedShortLocationName": "Arlanda C",
+            "LocationSignature": "Arnc",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Arlanda central"
+          },
+          {
+            "AdvertisedLocationName": "Lund C",
+            "AdvertisedShortLocationName": "Lund C",
+            "LocationSignature": "Lu",
+            "CountryCode": "SE",
+            "OfficialLocationName": "Lunds central"
+          },
+          {
+            "AdvertisedLocationName": "København H",
+            "AdvertisedShortLocationName": "Köpenhamn H",
+            "LocationSignature": "Kb",
+            "CountryCode": "DK",
+            "OfficialLocationName": "Köpenhamn H"
+          },
+          {
+            "AdvertisedLocationName": "Oslo S",
+            "AdvertisedShortLocationName": "Oslo S",
+            "LocationSignature": "Osl",
+            "CountryCode": "NO",
+            "OfficialLocationName": "Oslo sentralstasjon"
+          }
+        ],
+        "INFO": {
+          "LASTCHANGEID": "7346178239462395904"
+        }
+      }
+    ]
+  }
+}

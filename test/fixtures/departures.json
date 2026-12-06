@@ -1,0 +1,356 @@
+{
+  "RESPONSE": {
+    "RESULT": [
+      {
+        "TrainAnnouncement": [
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000001",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:02:00.000+01:00",
+            "AdvertisedTrainIdent": "222",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "SJ",
+            "OtherInformation": [],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "SJ Snabbtåg"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "Lu",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [],
+            "EstimatedTimeAtLocation": "2026-12-07T09:29:20.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "14"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000002",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:24:00.000+01:00",
+            "AdvertisedTrainIdent": "3529",
+            "Canceled": false,
+            "Deviation": [
+              {
+                "Code": "ANA002",
+                "Description": "Spårändrat"
+              }
+            ],
+            "Operator": "SJ",
+            "OtherInformation": [
+              {
+                "Code": "ONA041",
+                "Description": "Bakre tågdel går endast till Hallsberg"
+              }
+            ],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "SJ Regional"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "Ks",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Ör",
+                "Priority": 1,
+                "Order": 0
+              },
+              {
+                "LocationName": "Hpbg",
+                "Priority": 1,
+                "Order": 1
+              },
+              {
+                "LocationName": "Lå",
+                "Priority": 1,
+                "Order": 2
+              },
+              {
+                "LocationName": "Dg",
+                "Priority": 1,
+                "Order": 3
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:32:25.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "15"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000003",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:25:00.000+01:00",
+            "AdvertisedTrainIdent": "4928",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "MTRN",
+            "OtherInformation": [
+              {
+                "Code": "ONA050",
+                "Description": "Stannar inte vid Helenelund, Rotebro"
+              }
+            ],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "Pendeltåg"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "Mr",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Sod",
+                "Priority": 1,
+                "Order": 0
+              },
+              {
+                "LocationName": "Sol",
+                "Priority": 1,
+                "Order": 1
+              },
+              {
+                "LocationName": "Sta",
+                "Priority": 1,
+                "Order": 2
+              },
+              {
+                "LocationName": "Upv",
+                "Priority": 1,
+                "Order": 3
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:27:00.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "1"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000004",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:27:00.000+01:00",
+            "AdvertisedTrainIdent": "7429",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "MTRN",
+            "OtherInformation": [],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "Pendeltåg"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "Söc",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Sst",
+                "Priority": 1,
+                "Order": 0
+              },
+              {
+                "LocationName": "Flb",
+                "Priority": 1,
+                "Order": 1
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:27:00.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "15"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000005",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:28:00.000+01:00",
+            "AdvertisedTrainIdent": "1726",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "SJ",
+            "OtherInformation": [],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "SJ Regional"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "G",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Sk",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:28:00.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "8"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000006",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:29:00.000+01:00",
+            "AdvertisedTrainIdent": "2726",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "SJ",
+            "OtherInformation": [],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "SJ Regional"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "Lp",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Sy",
+                "Priority": 1,
+                "Order": 0
+              },
+              {
+                "LocationName": "Nr",
+                "Priority": 1,
+                "Order": 1
+              },
+              {
+                "LocationName": "Kh",
+                "Priority": 1,
+                "Order": 2
+              },
+              {
+                "LocationName": "My",
+                "Priority": 1,
+                "Order": 3
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:29:00.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "7"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000007",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:30:00.000+01:00",
+            "AdvertisedTrainIdent": "28301",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "MTRN",
+            "OtherInformation": [],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "Pendeltåg"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "Vhe",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Sod",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:30:00.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "2"
+          },
+          {
+            "ActivityId": "1500adde-0000-4000-8000-000000000008",
+            "Advertised": true,
+            "AdvertisedTimeAtLocation": "2026-12-07T09:31:00.000+01:00",
+            "AdvertisedTrainIdent": "3226",
+            "Canceled": false,
+            "Deviation": [],
+            "Operator": "SJ",
+            "OtherInformation": [
+              {
+                "Code": "ONA012",
+                "Description": "Kortare tåg än vanligt"
+              }
+            ],
+            "ProductInformation": [
+              {
+                "Code": "PNA",
+                "Description": "SJ Regional"
+              }
+            ],
+            "ToLocation": [
+              {
+                "LocationName": "M",
+                "Priority": 1,
+                "Order": 0
+              }
+            ],
+            "ViaToLocation": [
+              {
+                "LocationName": "Nr",
+                "Priority": 1,
+                "Order": 0
+              },
+              {
+                "LocationName": "Arnc",
+                "Priority": 1,
+                "Order": 1
+              },
+              {
+                "LocationName": "As",
+                "Priority": 1,
+                "Order": 2
+              },
+              {
+                "LocationName": "Gas",
+                "Priority": 1,
+                "Order": 3
+              }
+            ],
+            "EstimatedTimeAtLocation": "2026-12-07T09:31:00.000+01:00",
+            "EstimatedTimeIsPreliminary": false,
+            "TrackAtLocation": "5"
+          }
+        ],
+        "INFO": {
+          "LASTCHANGEID": "7346178239462395904"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+Gladys Trafikverket Train integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The stations, departures and station messages come from the open API of
+Trafikverket, the Swedish Transport Administration
+(https://data.trafikverket.se, https://api.trafikinfo.trafikverket.se), read
+with the personal key of each user. Trafikverket publishes these data under
+Creative Commons CC0 1.0. The widgets show the source (Trafikverket) and the
+time of each reading.
+
+The queries (object types, namespaces, schema versions, fields) were written
+after pytrafikverket (https://github.com/gjohansson-ST/pytrafikverket) and
+tagradar (https://github.com/sebdanielsson/tagradar), both MIT License; no code
+of theirs is copied. The files under test/fixtures are made up after the
+documented shapes, not real answers.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Trafikverket or any railway operator.

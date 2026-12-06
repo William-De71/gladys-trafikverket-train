@@ -1,0 +1,68 @@
+{
+  "RESPONSE": {
+    "RESULT": [
+      {
+        "TrainStationMessage": [
+          {
+            "Id": "6068091",
+            "MediaType": "Monitor",
+            "LocationCode": "Hpbg",
+            "StartDateTime": "2026-12-07T08:06:00.000+01:00",
+            "FreeText": "Banarbete mellan Hallsberg och Kil: ersättningsbussar. Restiden blir längre.",
+            "Status": "Normal",
+            "Deleted": false,
+            "ModifiedTime": "2026-12-07T07:00:00.000Z",
+            "EndDateTime": "2026-12-07T09:30:00.000+01:00"
+          },
+          {
+            "Id": "7006841",
+            "MediaType": "Monitor",
+            "LocationCode": "Lp",
+            "StartDateTime": "2026-12-05T04:00:00.000+01:00",
+            "FreeText": "Spårarbete vid Linköping C: färre tåg. Se tidtabellen.",
+            "Status": "Normal",
+            "Deleted": false,
+            "ModifiedTime": "2026-12-07T07:00:00.000Z",
+            "EndDateTime": "2026-12-12T02:00:00.000+01:00"
+          },
+          {
+            "Id": "7008203",
+            "MediaType": "Utrop",
+            "LocationCode": "M",
+            "StartDateTime": "2026-12-05T05:00:00.000+01:00",
+            "FreeText": "Ändrade tider mellan Malmö C och København H. Kontrollera din resa.",
+            "Status": "Normal",
+            "Deleted": false,
+            "ModifiedTime": "2026-12-07T07:00:00.000Z",
+            "EndDateTime": "2026-12-10T01:00:00.000+01:00"
+          },
+          {
+            "Id": "7008314",
+            "MediaType": "Monitor",
+            "LocationCode": "M",
+            "StartDateTime": "2026-12-07T06:00:00.000+01:00",
+            "FreeText": "Ändrade tider mellan Malmö C och København H. Kontrollera din resa.",
+            "Status": "Normal",
+            "Deleted": false,
+            "ModifiedTime": "2026-12-07T07:00:00.000Z",
+            "EndDateTime": "2026-12-08T07:30:00.000+01:00"
+          },
+          {
+            "Id": "7008291",
+            "MediaType": "Plattformsskylt",
+            "LocationCode": "Lu",
+            "StartDateTime": "2026-12-07T07:50:00.000+01:00",
+            "FreeText": "Tåget mot Köpenhamn går från spår 3.",
+            "Status": "Normal",
+            "Deleted": false,
+            "ModifiedTime": "2026-12-07T07:00:00.000Z",
+            "EndDateTime": "2026-12-07T10:25:00.000+01:00"
+          }
+        ],
+        "INFO": {
+          "LASTCHANGEID": "7346178239462395904"
+        }
+      }
+    ]
+  }
+}
